@@ -1,26 +1,13 @@
 package day1;
 
 import com.microsoft.playwright.*;
+
+import pages.LoginPage;
+
 import org.testng.annotations.Test;
 
 import static org.testng.Assert.*;
 
-class LoginPage {
-	  Page page;
-	  String username = "#user-name";
-	  String password = "#password";
-	  String loginBtn = "#login-button";
-
-	  public LoginPage(Page page) {
-	    this.page = page;
-	  }
-
-	  public void login(String user, String pass) {
-	    page.fill(username, user);
-	    page.fill(password, pass);
-	    page.click(loginBtn);
-	  }
-	}
 public class CheckoutTest {
   @Test
   public void testCheckoutFlow() {

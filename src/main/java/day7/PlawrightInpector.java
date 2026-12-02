@@ -11,6 +11,6 @@ public class PlawrightInpector {
 	Browser browser = playwright.chromium().launch(new LaunchOptions().setHeadless(false));
 	Page page = browser.newContext().newPage();
 	page.navigate("https://facebook.com");
-	page.pause();//act like check point fot playwright inspector 
+	page.pause();//act like check point for playwright inspector 
 }
 }
